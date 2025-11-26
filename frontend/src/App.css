@@ -1,0 +1,41 @@
+/* Fix for html2canvas removing list bullets */
+.pdf-content ul {
+  list-style-type: disc !important;
+  padding-left: 22px !important;
+  margin-left: 12px !important;
+  display: block !important;
+}
+
+.pdf-content ol {
+  list-style-type: decimal !important;
+  padding-left: 22px !important;
+  margin-left: 12px !important;
+  display: block !important;
+}
+
+.pdf-content li {
+  display: list-item !important;
+  margin: 4px 0;
+}
+
+/* Fix underline, bold, italic sometimes disappearing */
+.pdf-content u {
+  text-decoration: underline !important;
+}
+
+.section {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+@media print {
+  .section {
+    page-break-before: auto;
+  }
+}
+
+@media print {
+  * {
+    overflow: visible !important;
+  }
+}
